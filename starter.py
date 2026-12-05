@@ -12,8 +12,7 @@ def part2(lines):
 if __name__ == "__main__":
 
     INPUTFILE = "input.txt"
-    if len(argv) > 1:
-        if argv[1] in ("--test", "-t"):
+    if len(argv) > 1 and argv[1] in ("--test", "-t"):
             print("----- TEST MODE -----")
             INPUTFILE = "sample_input.txt"
 
